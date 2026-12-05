@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahnaf · thank you</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="favicon.svg">
+<title>Ahnaf · projects</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
   body{ background:var(--bg); color:var(--text); font-family:var(--sans); font-size:19px;
     line-height:1.6; text-transform:lowercase; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a{ color:inherit; text-decoration:none; }
-  .wrap{ max-width:820px; margin:0 auto 0 clamp(28px,7vw,120px); padding:0 28px; position:relative; z-index:1; }
+  .wrap{ max-width:600px; margin:0 auto 0 clamp(28px,7vw,120px); padding:0 28px; position:relative; z-index:1; }
   nav{ position:fixed; top:0; left:0; right:0; z-index:50; display:flex; align-items:center;
     justify-content:space-between; padding:16px 28px; background:transparent;
     opacity:0; transform:translateY(-12px);
@@ -53,9 +53,8 @@
   .back{ display:inline-block; padding:30px 0 60px; font-size:15px; color:var(--accent); transition:color .25s; }
   .back:hover{ color:var(--accent); }
   .lede{ color:var(--muted); font-size:16px; margin:6px 0 26px; max-width:580px; }
-  .people{ columns:210px 3; column-gap:40px; max-width:760px; margin-top:8px; font-size:18px; color:var(--text); }
-  .person{ display:block; line-height:2.0; break-inside:avoid; white-space:nowrap; }
-  .closing{ color:var(--muted); font-size:16px; margin-top:30px; max-width:600px; line-height:1.6; }
+  .people{ max-width:620px; margin-top:4px; font-size:18px; line-height:1.95; color:var(--text); }
+  .person{ white-space:nowrap; }
   .sep{ color:var(--muted); }
   a.person{ color:var(--accent); text-decoration:underline; text-decoration-color:var(--accent-soft); text-underline-offset:4px;
     text-decoration-thickness:1.5px; transition:text-decoration-color .2s; }
@@ -98,27 +97,68 @@
   <a href="/" class="nav-name">Ahnaf</a>
   <div class="nav-links">
     <a href="/" class="section-link">home</a>
-    <a href="past.html" class="section-link">experiences</a>
-    <a href="projects.html" class="section-link">projects</a>
-    <a href="thanks.html" class="section-link">thank you</a>
-    <a href="resume.pdf" target="_blank" rel="noopener" class="section-link">resume</a>
+    <a href="/experiences/" class="section-link">experiences</a>
+    <a href="/projects/" class="section-link">projects</a>
+    <a href="/thanks/" class="section-link">thank you</a>
+    <a href="/resume.pdf" target="_blank" rel="noopener" class="section-link">resume</a>
     <button class="music-btn" id="musicBtn" aria-label="Toggle ambient music">
       <span class="bars"><i></i><i></i><i></i></span><span id="musicLabel">sound</span>
     </button>
   </div>
 </nav>
 <header class="top wrap fade">
-  <h1>thank you</h1>
+  <h1>projects</h1>
 </header>
 <div class="wrap fade">
-  <p class="lede">some of the people who inspire me and whose work has shaped how i think and who i am. i know a few of them personally; most, i've never met. i'm grateful to all of them.</p>
-  <div class="people">
-<span class="person">addi</span><span class="person">ayman</span><span class="person">ben gilbert</span><span class="person">carl jung</span><span class="person">chris williamson</span><span class="person">conrad yu</span><span class="person">david rosenthal</span><a class="person" href="https://www.linkedin.com/in/ella-schlaghecke/" target="_blank" rel="noopener">ella schlaghecke</a><span class="person">ezra klein</span><span class="person">jeff kinney</span><span class="person">jonathan haidt</span><span class="person">kaitlyn mcgovern</span><span class="person">kasai major-browne</span><span class="person">kelly dunn</span><span class="person">lyn chen</span><span class="person">matthew kuo</span><span class="person">mutammim</span><span class="person">nicole sun</span><span class="person">rick riordan</span><span class="person">riya shahani</span><span class="person">sadit</span><span class="person">scott galloway</span><span class="person">simarjeet singh</span><a class="person" href="https://dr.ntu.edu.sg/cris/rp/rp00917?ST_EMAILID=AHYSNG" target="_blank" rel="noopener">sng hui ying</a><span class="person">yuval noah harari</span>
+  <p class="lede">the things i'm most proud of. often very whimsical, and almost always about gathering some very cool people.</p>
+  <div class="list">
+      <div class="p-item">
+        <span class="p-name">World Record Hide & Seek</span>
+        <p class="p-desc">200+ people playing hide-and-seek across the toronto islands, for charity. was attempting the world record... unfortunately, did not make the cut, but next time for sure! got coverage on <a href="https://www.tiktok.com/@cbctoronto/video/7671419549748612370?_r=1&_t=ZS-98hJ9xNpE2S" target="_blank" rel="noopener">cbc</a> and <a href="https://nowtoronto.com/news/toronto-hide-and-seek-world-record/" target="_blank" rel="noopener">now toronto</a>.</p>
+        <div class="p-gallery"><img class="p-thumb" src="/hideandseek.jpg" data-full="/hideandseek.jpg" loading="lazy" alt="World Record Hide & Seek"></div>
+      </div>
+      <div class="p-item">
+        <a class="p-name" href="https://wakeup.sg/walk-accross-country-sg-50km/" target="_blank" rel="noopener">Walking Across Singapore</a>
+        <p class="p-desc">i convinced 50 strangers from the internet to walk 50km across an entire country with me in a single day. it <a href="https://wakeup.sg/walk-accross-country-sg-50km/" target="_blank" rel="noopener">made singaporean news as well</a>, and somehow earned me the title of honorary singaporean. still the most insane thing i've organized.</p>
+        <div class="p-gallery"><img class="p-thumb" src="/walk.jpg" data-full="/walk.jpg" loading="lazy" alt="Walking Across Singapore"></div>
+      </div>
+      <div class="p-item">
+        <span class="p-name">StupidHacks</span>
+        <p class="p-desc">a hackathon where the only rule is that your idea has to be stupid. started in 2025, now run in toronto, kingston, ottawa, waterloo, london, singapore, san francisco, and australia. thousands of builders, zero useful software.</p>
+        <div class="p-gallery"><img class="p-thumb" src="/stupidhacks-1.jpg" data-full="/stupidhacks-1.jpg" loading="lazy" alt="StupidHacks"><img class="p-thumb" src="/stupidhacks-2.jpg" data-full="/stupidhacks-2.jpg" loading="lazy" alt="StupidHacks"></div>
+      </div>
+      <div class="p-item">
+        <span class="p-name">IdeasFest</span>
+        <p class="p-desc">organized singapore's biggest ever event for builders and dreamers on my exchange semester. we got 400 people to show up and do something beautiful.</p>
+        <div class="p-gallery"><img class="p-thumb" src="/ideasfest-1.jpg" data-full="/ideasfest-1.jpg" loading="lazy" alt="IdeasFest"><img class="p-thumb" src="/ideasfest-2.jpg" data-full="/ideasfest-2.jpg" loading="lazy" alt="IdeasFest"></div>
+      </div>
+      <div class="p-item">
+        <a class="p-name" href="https://www.instagram.com/p/DQ4cqSRja0J/" target="_blank" rel="noopener">Genesis Ventures</a>
+        <p class="p-desc">curated gatherings at queen's, from powerpoint nights to long table dinners, made to inspire canada's next generation of builders.</p>
+        <div class="p-media"><div class="p-gallery"><img class="p-thumb" src="/genesis.jpg" data-full="/genesis.jpg" loading="lazy" alt="Genesis Ventures"></div><div class="p-embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DQ4cqSRja0J/" data-instgrm-version="14"></blockquote></div></div>
+      </div>
+      <div class="p-item">
+        <a class="p-name" href="https://socratica.info/" target="_blank" rel="noopener">Socratica</a>
+        <p class="p-desc">a community for people who make things, built around sessions where everyone sits down and works on their own stuff in the same room. i host <a href="https://www.id8.place/" target="_blank" rel="noopener">id8</a> (kingston) and <a href="https://www.merakiuoft.com/" target="_blank" rel="noopener">meraki</a> (toronto).</p>
+      </div>
+      <div class="p-item">
+        <span class="p-name">Policy Hackathon</span>
+        <p class="p-desc">the first policy hackathon ever run in canada, built from scratch in under two months with no template and no money.</p>
+      </div>
   </div>
-  <p class="closing">these are just some of the people who've impacted my life. so many others who aren't mentioned here have shaped me just as much, and i'm grateful for every one of them.</p>
   <a class="back" href="/">← back home</a>
 </div>
-<audio id="ambient" loop preload="none"><source src="good-days.mp3" type="audio/mpeg"></audio>
+<div id="lb" class="lb" aria-hidden="true"><img id="lbImg" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></div>
+<script>
+(function(){ const lb=document.getElementById('lb'), img=document.getElementById('lbImg'); if(!lb) return;
+  document.querySelectorAll('.p-thumb').forEach(t=>t.addEventListener('click',()=>{ img.src=t.getAttribute('data-full')||t.src; lb.classList.add('open'); }));
+  const close=()=>{ lb.classList.remove('open'); setTimeout(()=>{ if(!lb.classList.contains('open')) img.src=''; },320); };
+  lb.addEventListener('click', close);
+  addEventListener('keydown', e=>{ if(e.key==='Escape') close(); });
+})();
+</script>
+<script async src="//www.instagram.com/embed.js"></script>
+<audio id="ambient" loop preload="none"><source src="/good-days.mp3" type="audio/mpeg"></audio>
 <script>
 (function(){ const btn=document.getElementById('musicBtn'), label=document.getElementById('musicLabel'), audio=document.getElementById('ambient');
   if(!btn||!audio) return;

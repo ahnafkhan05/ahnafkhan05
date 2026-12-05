@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahnaf · experiences</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="favicon.svg">
+<title>Ahnaf · thank you</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
   body{ background:var(--bg); color:var(--text); font-family:var(--sans); font-size:19px;
     line-height:1.6; text-transform:lowercase; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a{ color:inherit; text-decoration:none; }
-  .wrap{ max-width:600px; margin:0 auto 0 clamp(28px,7vw,120px); padding:0 28px; position:relative; z-index:1; }
+  .wrap{ max-width:820px; margin:0 auto 0 clamp(28px,7vw,120px); padding:0 28px; position:relative; z-index:1; }
   nav{ position:fixed; top:0; left:0; right:0; z-index:50; display:flex; align-items:center;
     justify-content:space-between; padding:16px 28px; background:transparent;
     opacity:0; transform:translateY(-12px);
@@ -53,8 +53,9 @@
   .back{ display:inline-block; padding:30px 0 60px; font-size:15px; color:var(--accent); transition:color .25s; }
   .back:hover{ color:var(--accent); }
   .lede{ color:var(--muted); font-size:16px; margin:6px 0 26px; max-width:580px; }
-  .people{ max-width:620px; margin-top:4px; font-size:18px; line-height:1.95; color:var(--text); }
-  .person{ white-space:nowrap; }
+  .people{ columns:210px 3; column-gap:40px; max-width:760px; margin-top:8px; font-size:18px; color:var(--text); }
+  .person{ display:block; line-height:2.0; break-inside:avoid; white-space:nowrap; }
+  .closing{ color:var(--muted); font-size:16px; margin-top:30px; max-width:600px; line-height:1.6; }
   .sep{ color:var(--muted); }
   a.person{ color:var(--accent); text-decoration:underline; text-decoration-color:var(--accent-soft); text-underline-offset:4px;
     text-decoration-thickness:1.5px; transition:text-decoration-color .2s; }
@@ -97,65 +98,27 @@
   <a href="/" class="nav-name">Ahnaf</a>
   <div class="nav-links">
     <a href="/" class="section-link">home</a>
-    <a href="past.html" class="section-link">experiences</a>
-    <a href="projects.html" class="section-link">projects</a>
-    <a href="thanks.html" class="section-link">thank you</a>
-    <a href="resume.pdf" target="_blank" rel="noopener" class="section-link">resume</a>
+    <a href="/experiences/" class="section-link">experiences</a>
+    <a href="/projects/" class="section-link">projects</a>
+    <a href="/thanks/" class="section-link">thank you</a>
+    <a href="/resume.pdf" target="_blank" rel="noopener" class="section-link">resume</a>
     <button class="music-btn" id="musicBtn" aria-label="Toggle ambient music">
       <span class="bars"><i></i><i></i><i></i></span><span id="musicLabel">sound</span>
     </button>
   </div>
 </nav>
 <header class="top wrap fade">
-  <h1>experiences</h1>
+  <h1>thank you</h1>
 </header>
 <div class="wrap fade">
-  <!-- EDIT: each item is a past experience — role, company + one short line. Point href to details if any. -->
-  <div class="list">
-      <div class="item">
-        <span class="date">may – jul 2025</span>
-        <span class="name">Community Lead, VSpace</span>
-        <span class="desc">organized 20+ events for 400+ people</span>
-      </div>
-      <div class="item">
-        <span class="date">dec 2024 – dec 2025</span>
-        <span class="name">Residence Don, Queen's University</span>
-        <span class="desc">looked after 25 students and got to watch them grow through their first year at queen's</span>
-      </div>
-      <a class="item" href="https://www.myams.org/" target="_blank" rel="noopener">
-        <span class="date">sep 2024 – apr 2025</span>
-        <span class="name">Production Staff, AMS Media Centre</span>
-        <span class="desc">learned the difference between a4 and letter paper</span>
-      </a>
-      <div class="item">
-        <span class="date">jun 2024 – present</span>
-        <span class="name">Operations & Data Lead, Sufia Supermarket</span>
-        <span class="desc">helped with logistics at my family's grocery store — super proud of my parents for it</span>
-      </div>
-      <a class="item" href="https://www.harbourtourstoronto.ca/" target="_blank" rel="noopener">
-        <span class="date">apr – sep 2024</span>
-        <span class="name">Captain & Tour Guide, Toronto Harbour Tours</span>
-        <span class="desc">youngest-ever guide, captained boats for up to 60 passengers</span>
-      </a>
-      <a class="item" href="https://www.cityofkingston.ca/" target="_blank" rel="noopener">
-        <span class="date">dec 2023 – apr 2024</span>
-        <span class="name">Project Assistant, City of Kingston</span>
-        <span class="desc">evaluated the feasibility of a public market for the city of kingston</span>
-      </a>
-      <a class="item" href="https://pplgroup.com/" target="_blank" rel="noopener">
-        <span class="date">oct 2021 – jun 2023</span>
-        <span class="name">Recreation Coordinator, PPL Aquatic</span>
-        <span class="desc">bleached way too many of my pants, turned the spa green, and learned pool chemistry</span>
-      </a>
-      <div class="item">
-        <span class="date">apr 2021 – jun 2023</span>
-        <span class="name">Campaign Canvasser</span>
-        <span class="desc">knocked on 3,000+ doors and learned that almost everyone will talk to you if you ask nicely</span>
-      </div>
+  <p class="lede">some of the people who inspire me and whose work has shaped how i think and who i am. i know a few of them personally; most, i've never met. i'm grateful to all of them.</p>
+  <div class="people">
+<span class="person">addi</span><span class="person">ayman</span><span class="person">ben gilbert</span><span class="person">carl jung</span><span class="person">chris williamson</span><span class="person">conrad yu</span><span class="person">david rosenthal</span><span class="person">ella schlaghecke</span><span class="person">ezra klein</span><span class="person">jeff kinney</span><span class="person">jonathan haidt</span><span class="person">kaitlyn mcgovern</span><span class="person">kasai major-browne</span><span class="person">kelly dunn</span><span class="person">lyn chen</span><span class="person">matthew kuo</span><span class="person">mutammim</span><span class="person">nicole sun</span><span class="person">rick riordan</span><span class="person">riya shahani</span><span class="person">sadit</span><span class="person">scott galloway</span><span class="person">simarjeet singh</span><span class="person">sng hui ying</span><span class="person">yuval noah harari</span>
   </div>
+  <p class="closing">these are just some of the people who've impacted my life. so many others who aren't mentioned here have shaped me just as much, and i'm grateful for every one of them.</p>
   <a class="back" href="/">← back home</a>
 </div>
-<audio id="ambient" loop preload="none"><source src="good-days.mp3" type="audio/mpeg"></audio>
+<audio id="ambient" loop preload="none"><source src="/good-days.mp3" type="audio/mpeg"></audio>
 <script>
 (function(){ const btn=document.getElementById('musicBtn'), label=document.getElementById('musicLabel'), audio=document.getElementById('ambient');
   if(!btn||!audio) return;
