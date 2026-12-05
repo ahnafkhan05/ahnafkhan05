@@ -19,7 +19,7 @@
   body{ background:var(--bg); color:var(--text); font-family:var(--sans); font-size:19px;
     line-height:1.6; text-transform:lowercase; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a{ color:inherit; text-decoration:none; }
-  .wrap{ max-width:600px; margin:0 auto 0 clamp(28px,7vw,120px); padding:0 28px; position:relative; z-index:1; }
+  .wrap{ max-width:820px; margin:0 auto 0 clamp(28px,7vw,120px); padding:0 28px; position:relative; z-index:1; }
   nav{ position:fixed; top:0; left:0; right:0; z-index:50; display:flex; align-items:center;
     justify-content:space-between; padding:16px 28px; background:transparent;
     opacity:0; transform:translateY(-12px);
@@ -53,8 +53,9 @@
   .back{ display:inline-block; padding:30px 0 60px; font-size:15px; color:var(--accent); transition:color .25s; }
   .back:hover{ color:var(--accent); }
   .lede{ color:var(--muted); font-size:16px; margin:6px 0 26px; max-width:580px; }
-  .people{ max-width:620px; margin-top:4px; font-size:18px; line-height:1.95; color:var(--text); }
-  .person{ white-space:nowrap; }
+  .people{ columns:210px 3; column-gap:40px; max-width:760px; margin-top:8px; font-size:18px; color:var(--text); }
+  .person{ display:block; line-height:2.0; break-inside:avoid; white-space:nowrap; }
+  .closing{ color:var(--muted); font-size:16px; margin-top:30px; max-width:600px; line-height:1.6; }
   .sep{ color:var(--muted); }
   a.person{ color:var(--accent); text-decoration:underline; text-decoration-color:var(--accent-soft); text-underline-offset:4px;
     text-decoration-thickness:1.5px; transition:text-decoration-color .2s; }
@@ -111,8 +112,9 @@
 <div class="wrap fade">
   <p class="lede">some of the people who inspire me and whose work has shaped how i think and who i am. i know a few of them personally; most, i've never met. i'm grateful to all of them.</p>
   <div class="people">
-<span class="person">addi</span><span class="sep"> · </span><span class="person">ayman</span><span class="sep"> · </span><span class="person">ben gilbert</span><span class="sep"> · </span><span class="person">carl jung</span><span class="sep"> · </span><span class="person">chris williamson</span><span class="sep"> · </span><span class="person">conrad yu</span><span class="sep"> · </span><span class="person">david rosenthal</span><span class="sep"> · </span><span class="person">drake</span><span class="sep"> · </span><a class="person" href="https://www.linkedin.com/in/ella-schlaghecke/" target="_blank" rel="noopener">ella schlaghecke</a><span class="sep"> · </span><span class="person">ezra klein</span><span class="sep"> · </span><span class="person">jeff kinney</span><span class="sep"> · </span><span class="person">joji</span><span class="sep"> · </span><span class="person">jonathan haidt</span><span class="sep"> · </span><span class="person">kaitlyn mcgovern</span><span class="sep"> · </span><span class="person">kasai major-browne</span><span class="sep"> · </span><span class="person">kelly dunn</span><span class="sep"> · </span><span class="person">lyn chen</span><span class="sep"> · </span><span class="person">matthew kuo</span><span class="sep"> · </span><span class="person">mutammim</span><span class="sep"> · </span><span class="person">nicole sun</span><span class="sep"> · </span><span class="person">noah kahan</span><span class="sep"> · </span><span class="person">rick riordan</span><span class="sep"> · </span><span class="person">riya shahani</span><span class="sep"> · </span><span class="person">sadit</span><span class="sep"> · </span><span class="person">scott galloway</span><span class="sep"> · </span><span class="person">simarjeet singh</span><span class="sep"> · </span><a class="person" href="https://dr.ntu.edu.sg/cris/rp/rp00917?ST_EMAILID=AHYSNG" target="_blank" rel="noopener">sng hui ying</a><span class="sep"> · </span><span class="person">the weeknd</span><span class="sep"> · </span><span class="person">yuval noah harari</span>
+<span class="person">addi</span><span class="person">ayman</span><span class="person">ben gilbert</span><span class="person">carl jung</span><span class="person">chris williamson</span><span class="person">conrad yu</span><span class="person">david rosenthal</span><a class="person" href="https://www.linkedin.com/in/ella-schlaghecke/" target="_blank" rel="noopener">ella schlaghecke</a><span class="person">ezra klein</span><span class="person">jeff kinney</span><span class="person">jonathan haidt</span><span class="person">kaitlyn mcgovern</span><span class="person">kasai major-browne</span><span class="person">kelly dunn</span><span class="person">lyn chen</span><span class="person">matthew kuo</span><span class="person">mutammim</span><span class="person">nicole sun</span><span class="person">rick riordan</span><span class="person">riya shahani</span><span class="person">sadit</span><span class="person">scott galloway</span><span class="person">simarjeet singh</span><a class="person" href="https://dr.ntu.edu.sg/cris/rp/rp00917?ST_EMAILID=AHYSNG" target="_blank" rel="noopener">sng hui ying</a><span class="person">yuval noah harari</span>
   </div>
+  <p class="closing">these are just some of the people who've impacted my life. so many others who aren't mentioned here have shaped me just as much, and i'm grateful for every one of them.</p>
   <a class="back" href="index.html">← back home</a>
 </div>
 <audio id="ambient" loop preload="none"><source src="good-days.mp3" type="audio/mpeg"></audio>
