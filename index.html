@@ -10,7 +10,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ahnaf Khan</title>
-<meta name="description" content="Ahnaf Khan — endlessly curious about people, ideas, and how the world works. currently exploring side projects, reading good books, and always looking to learn something new.">
+<meta name="description" content="Ahnaf Khan — endlessly curious about people, ideas, and how the world works. currently exploring side projects, gathering people, and always looking to learn something new.">
+<link rel="canonical" href="https://ahnafk.ca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahnaf Khan">
+<meta property="og:url" content="https://ahnafk.ca/">
+<meta property="og:title" content="Ahnaf Khan">
+<meta property="og:description" content="endlessly curious about people, ideas, and how the world works. currently exploring side projects, gathering people, and always looking to learn something new.">
+<meta property="og:image" content="https://ahnafk.ca/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ahnaf Khan">
+<meta name="twitter:description" content="endlessly curious about people, ideas, and how the world works.">
+<meta name="twitter:image" content="https://ahnafk.ca/og.jpg">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,7 +72,7 @@
   .nav-links{ display:flex; align-items:center; gap:20px; font-size:14.5px; color:var(--text); }
   .nav-links a{ transition:color .25s, text-decoration-color .25s; text-decoration:underline;
     text-decoration-color:transparent; text-underline-offset:5px; text-decoration-thickness:1.5px; }
-  .nav-links a:hover{ color:var(--text); text-decoration-color:var(--text); }
+  .nav-links a:hover{ color:var(--accent); text-decoration-color:var(--accent); }
   .music-btn{ display:inline-flex; align-items:center; gap:8px; cursor:pointer;
     border:1px solid var(--line); border-radius:999px; padding:6px 13px; font-size:13px;
     color:var(--muted); background:rgba(241,237,232,.55); backdrop-filter:blur(4px); transition:.25s; }
@@ -87,8 +100,8 @@
     animation:rise 1s .3s both cubic-bezier(.2,.7,.2,1); }
   .hero-social{ margin-top:30px; display:flex; gap:18px; font-size:14.5px;
     animation:rise 1s .6s both cubic-bezier(.2,.7,.2,1); }
-  .hero-social a{ color:var(--text); text-decoration:underline; text-decoration-color:rgba(23,21,15,.4); text-underline-offset:4px; text-shadow:0 1px 3px rgba(244,239,228,.55); transition:text-decoration-color .2s; }
-  .hero-social a:hover{ text-decoration-color:var(--text); }
+  .hero-social a{ color:var(--text); text-decoration:underline; text-decoration-color:var(--accent-soft); text-underline-offset:4px; text-shadow:0 1px 3px rgba(244,239,228,.55); transition:text-decoration-color .2s, color .2s; }
+  .hero-social a:hover{ color:var(--accent); text-decoration-color:var(--accent); }
 
   /* below the fold — text kept in the upper, cream zone so the art stays readable behind */
   #about{ min-height:100vh; padding:16vh 0 0; }
