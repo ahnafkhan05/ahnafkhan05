@@ -60,10 +60,10 @@
   nav.scrolled{ background:linear-gradient(to bottom, var(--bg), transparent); backdrop-filter:blur(10px); }
   .nleft{ display:flex; align-items:baseline; gap:24px; }
   .nav-name{ font-family:var(--serif); font-style:italic; font-size:19px; letter-spacing:.01em; text-transform:none; white-space:nowrap; }
-  .nav-links{ display:flex; align-items:center; gap:20px; font-size:14.5px; color:var(--muted); }
+  .nav-links{ display:flex; align-items:center; gap:20px; font-size:14.5px; color:var(--text); }
   .nav-links a{ transition:color .25s, text-decoration-color .25s; text-decoration:underline;
     text-decoration-color:transparent; text-underline-offset:5px; text-decoration-thickness:1.5px; }
-  .nav-links a:hover{ color:var(--accent); text-decoration-color:var(--accent); }
+  .nav-links a:hover{ color:var(--text); text-decoration-color:var(--text); }
   .music-btn{ display:inline-flex; align-items:center; gap:8px; cursor:pointer;
     border:1px solid var(--line); border-radius:999px; padding:6px 13px; font-size:13px;
     color:var(--muted); background:rgba(241,237,232,.55); backdrop-filter:blur(4px); transition:.25s; }
@@ -82,7 +82,7 @@
 
   /* content scrolls over the art */
   .page{ position:relative; z-index:3; }
-  .hero{ min-height:100vh; }
+  .hero{ position:relative; min-height:100vh; }
   .intro{ padding:23vh 0 0 clamp(28px,7vw,120px); max-width:560px; }
   .name{ font-family:var(--serif); font-style:italic; font-weight:400; font-size:clamp(40px,5vw,60px);
     line-height:1.02; letter-spacing:0; text-transform:none; color:#2a2620; margin-bottom:20px;
@@ -100,8 +100,12 @@
   .tile svg{ width:19px; height:19px; stroke:currentColor; stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; }
   .hero-social{ margin-top:30px; display:flex; gap:18px; font-size:14.5px;
     animation:rise 1s .6s both cubic-bezier(.2,.7,.2,1); }
-  .hero-social a{ color:var(--accent); text-decoration:underline; text-decoration-color:var(--accent-soft); text-underline-offset:4px; transition:text-decoration-color .2s; }
-  .hero-social a:hover{ text-decoration-color:var(--accent); }
+  .hero-social a{ color:var(--text); text-decoration:underline; text-decoration-color:rgba(23,21,15,.4); text-underline-offset:4px; text-shadow:0 1px 3px rgba(244,239,228,.55); transition:text-decoration-color .2s; }
+  .hero-social a:hover{ text-decoration-color:var(--text); }
+  .hero-quote{ position:absolute; left:clamp(28px,7vw,120px); right:clamp(28px,5vw,60px); bottom:7vh; z-index:3;
+    font-family:var(--serif); font-style:italic; font-size:clamp(17px,2vw,23px); line-height:1.35; color:var(--text);
+    max-width:600px; text-shadow:0 1px 3px rgba(244,239,228,.6); animation:rise 1s .8s both cubic-bezier(.2,.7,.2,1); }
+  @media(max-width:680px){ .hero-quote{ position:static; margin:32px 0 0; } }
 
   /* below the fold — text kept in the upper, cream zone so the art stays readable behind */
   #about{ min-height:100vh; padding:16vh 0 0; }
@@ -142,7 +146,7 @@
 
 <nav id="nav">
   <div class="nleft">
-    <a href="index.html" class="nav-name">Ahnaf Khan</a>
+    <a href="/" class="nav-name">Ahnaf Khan</a>
     <div class="nav-links">
       <a href="past.html">experiences</a>
       <a href="projects.html">projects</a>
@@ -159,7 +163,7 @@
   <section class="hero">
     <div class="intro">
       <h1 class="name">Ahnaf Khan</h1>
-      <p class="lede">endlessly curious about people, ideas, and how the world works. currently exploring side projects, reading good books, and always looking to learn something new.</p>
+      <p class="lede">endlessly curious about people, ideas, and how the world works. currently exploring side projects, gathering people, and always looking to learn something new.</p>
       <div class="free">
         <span>in my free time,</span>
         <button class="tile" data-bg="trail-meadow.jpg" title="triathlon" aria-label="show the trail photo"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3.2"/><circle cx="18" cy="17" r="3.2"/><path d="M6 17l4-6h5l3 6M10 11l-1.5-3H6.5M13.5 8h3"/></svg></button>
@@ -173,19 +177,9 @@
         <a href="mailto:ahnaf.khan@queensu.ca">email</a>
       </div>
     </div>
+    <p class="hero-quote">“what an extraordinary thing it is to get to be alive at the same time as everyone else.”</p>
   </section>
 
-  <section class="quote">
-    <div class="inner">
-      <p>“what an extraordinary thing it is to get to be alive at the same time as everyone else.”</p>
-      <div class="social">
-        <a href="https://www.linkedin.com/in/ahnafkhann/" target="_blank" rel="noopener">linkedin</a>
-        <a href="https://x.com/ahnafkhann" target="_blank" rel="noopener">twitter</a>
-        <a href="https://ahnafkhann.substack.com/" target="_blank" rel="noopener">substack</a>
-        <a href="mailto:ahnaf.khan@queensu.ca">email</a>
-      </div>
-    </div>
-  </section>
 </div>
 
 <audio id="ambient" loop preload="none"><source id="ambientSrc" src="good-days.mp3" type="audio/mpeg"></audio>
