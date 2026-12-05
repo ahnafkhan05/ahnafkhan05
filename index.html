@@ -85,15 +85,6 @@
     animation:rise 1s .15s both cubic-bezier(.2,.7,.2,1); }
   .lede{ font-size:18px; line-height:1.65; color:var(--text); max-width:520px;
     animation:rise 1s .3s both cubic-bezier(.2,.7,.2,1); }
-  .free{ margin-top:26px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:16px;
-    animation:rise 1s .45s both cubic-bezier(.2,.7,.2,1); }
-  .tile{ width:34px; height:34px; border:1px solid var(--line); border-radius:7px; display:inline-flex;
-    align-items:center; justify-content:center; background:rgba(255,255,255,.4); color:#4a443a;
-    cursor:pointer; padding:0; font:inherit; -webkit-appearance:none; appearance:none;
-    transition:transform .25s, border-color .25s, color .25s, background .25s; }
-  .tile:hover{ transform:translateY(-3px); border-color:var(--accent); color:var(--accent); }
-  .tile.active{ border-color:var(--accent); color:var(--accent); background:rgba(37,85,214,.1); }
-  .tile svg{ width:19px; height:19px; stroke:currentColor; stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; }
   .hero-social{ margin-top:30px; display:flex; gap:18px; font-size:14.5px;
     animation:rise 1s .6s both cubic-bezier(.2,.7,.2,1); }
   .hero-social a{ color:var(--text); text-decoration:underline; text-decoration-color:rgba(23,21,15,.4); text-underline-offset:4px; text-shadow:0 1px 3px rgba(244,239,228,.55); transition:text-decoration-color .2s; }
@@ -132,7 +123,6 @@
 <div class="grid"></div>
 <div class="artbg" id="artbg">
   <div class="layer on" id="layerA" style="background-image:url('plains-moon.jpg')"></div>
-  <div class="layer" id="layerB"></div>
 </div>
 
 <nav id="nav">
@@ -155,12 +145,6 @@
     <div class="intro">
       <h1 class="name">Ahnaf Khan</h1>
       <p class="lede">endlessly curious about people, ideas, and how the world works. currently exploring side projects, gathering people, and always looking to learn something new.</p>
-      <div class="free">
-        <span>in my free time,</span>
-        <button class="tile" data-bg="trail-meadow.jpg" title="triathlon" aria-label="show the trail photo"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3.2"/><circle cx="18" cy="17" r="3.2"/><path d="M6 17l4-6h5l3 6M10 11l-1.5-3H6.5M13.5 8h3"/></svg></button>
-        <button class="tile active" data-bg="plains-moon.jpg" title="reading" aria-label="show the plains and moon photo"><svg viewBox="0 0 24 24"><path d="M12 6.5C10.5 5.3 8 5 4.5 5.3v12C8 17 10.5 17.3 12 18.5M12 6.5C13.5 5.3 16 5 19.5 5.3v12C16 17 13.5 17.3 12 18.5M12 6.5v12"/></svg></button>
-        <button class="tile" data-bg="fitzroy-sunset.jpg" title="exploring" aria-label="show the fitz roy photo"><svg viewBox="0 0 24 24"><path d="M3 18l5-9 3.5 5.5L14 11l7 7zM13 9.5l2-3.5"/></svg></button>
-      </div>
       <div class="hero-social">
         <a href="https://www.linkedin.com/in/ahnafkhann/" target="_blank" rel="noopener">linkedin</a>
         <a href="https://x.com/ahnafkhann" target="_blank" rel="noopener">twitter</a>
@@ -187,22 +171,6 @@
    which gives a clean parallax with no scroll-jank; the slow zoom does the motion) */
 (function(){ var nav=document.getElementById('nav');
   addEventListener('scroll', function(){ nav.classList.toggle('scrolled', (window.scrollY||0)>40); }, {passive:true});
-})();
-
-/* free-time tiles swap the landscape with a soft crossfade */
-(function(){
-  var layers=[document.getElementById('layerA'), document.getElementById('layerB')], active=0;
-  var tiles=[].slice.call(document.querySelectorAll('.tile[data-bg]'));
-  tiles.forEach(function(t){ var im=new Image(); im.src=t.getAttribute('data-bg'); }); // preload
-  function show(url, tile){
-    if(tile.classList.contains('active')) return;
-    var nxt=layers[1-active];
-    nxt.style.backgroundImage="url('"+url+"')";
-    void nxt.offsetWidth;
-    nxt.classList.add('on'); layers[active].classList.remove('on'); active=1-active;
-    tiles.forEach(function(x){ x.classList.toggle('active', x===tile); });
-  }
-  tiles.forEach(function(t){ t.addEventListener('click', function(){ show(t.getAttribute('data-bg'), t); }); });
 })();
 
 /* ambient music — fades, and resumes across pages via sessionStorage */
